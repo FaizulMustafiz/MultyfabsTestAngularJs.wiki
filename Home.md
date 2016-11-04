@@ -1,6 +1,6 @@
 # This is an AngularJS project. It’s a single module of an ERP. It is a single page application.
 
-**#The Index Page**
+## **The Index Page**
 ![Home Page](https://github.com/FaizulMustafiz/MultyfabsTestAngularJs/blob/master/MultyfabsTestAngularJs/MachineOperatorHomePage.PNG)
 
 ### In this project there are three tables 
